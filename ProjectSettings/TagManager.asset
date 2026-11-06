@@ -5,6 +5,11 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ball
+  - Player Wall
+  - Right Wall
+  - PlayerWall
+  - RightWall
+  - AiWall
   layers:
   - Default
   - TransparentFX
