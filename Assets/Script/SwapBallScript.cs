@@ -44,7 +44,11 @@ public class SwapBallScript : MonoBehaviour
     {
         transform.Rotate(0f, 0f, rotationBallSpeed * Time.deltaTime);
     }
-
+    public void ResetBall()
+    {
+        rb.linearVelocity = Vector2.zero;
+        transform.position = Vector2.zero;
+    }
     
 
 } 
