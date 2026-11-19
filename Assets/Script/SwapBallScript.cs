@@ -1,23 +1,32 @@
+using NUnit.Framework.Internal.Filters;
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem.Controls;
 using UnityEngine.UIElements;
 
+
+
 public class SwapBallScript : MonoBehaviour
 {
     private Rigidbody2D rb;
-
+    private SpriteRenderer sr;
+    
     [SerializeField] private float ballSpeed;
     [SerializeField] private float rotationBallSpeed = 360f;
+    [SerializeField] private float timeToMoveBall;
+    [SerializeField] private float contagemRegressiva = 0.5f;
+    
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-
-        Launch();
+        sr = GetComponent<SpriteRenderer>();
+        Invoke(methodName:"Launch", timeToMoveBall);
+        
     }
 
 
@@ -48,7 +57,26 @@ public class SwapBallScript : MonoBehaviour
     {
         rb.linearVelocity = Vector2.zero;
         transform.position = Vector2.zero;
+
+      
+        StartCoroutine(PlayBallRoutine());
     }
     
+    private IEnumerator PlayBallRoutine()
+    {
+        sr.enabled = true;
+        yield return new WaitForSeconds(0.5f);
+        sr.enabled = false;
+        yield return new WaitForSeconds(0.5f);
+        sr.enabled = true;
+        yield return new WaitForSeconds(0.5f);
+        sr.enabled = false;
+        yield return new WaitForSeconds(0.5f);
+        sr.enabled = true;
+        
+
+        Launch();
+
+    }
 
 } 

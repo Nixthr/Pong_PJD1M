@@ -1,0 +1,35 @@
+using UnityEngine;
+
+public class IaPaddle : MonoBehaviour
+{
+
+    [SerializeField] private float speed;
+    private SwapBallScript ball;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+        ball = FindAnyObjectByType(typeof(SwapBallScript)) as SwapBallScript;
+
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+       if (ball != null)
+        {
+            if (ball.transform.position.y > transform.position.y)
+            {
+                transform.Translate(Vector2.up * speed * Time.deltaTime);
+            }
+            else if (ball.transform.position.y < transform.position.y)
+            {
+                transform.Translate(Vector2.down * speed * Time.deltaTime);
+            }
+        }
+        
+
+    }
+}
