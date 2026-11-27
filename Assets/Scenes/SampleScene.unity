@@ -1540,8 +1540,8 @@ Transform:
   m_GameObject: {fileID: 1513640861}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -6.12, z: 0}
-  m_LocalScale: {x: 19.845, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: -5.8628, z: 0}
+  m_LocalScale: {x: 19.845, y: 1.5143, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 737191723}
@@ -1766,6 +1766,7 @@ MonoBehaviour:
   rotationBallSpeed: 360
   timeToMoveBall: 2
   contagemRegressiva: 0.5
+  isMoving: 0
 --- !u!1 &1727133147
 GameObject:
   m_ObjectHideFlags: 0
@@ -2038,8 +2039,8 @@ Transform:
   m_GameObject: {fileID: 2111203182}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.12, z: 0}
-  m_LocalScale: {x: 19.845, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 5.7894, z: 0}
+  m_LocalScale: {x: 19.845, y: 1.6614101, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 737191723}

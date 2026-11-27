@@ -13,10 +13,11 @@ public class SwapBallScript : MonoBehaviour
     private Rigidbody2D rb;
     private SpriteRenderer sr;
     
-    [SerializeField] private float ballSpeed;
+    [SerializeField] public float ballSpeed;
     [SerializeField] private float rotationBallSpeed = 360f;
     [SerializeField] private float timeToMoveBall;
     [SerializeField] private float contagemRegressiva = 0.5f;
+    public bool isMoving;
     
     
 
@@ -26,7 +27,7 @@ public class SwapBallScript : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
         Invoke(methodName:"Launch", timeToMoveBall);
-        
+        isMoving = false;
     }
 
 
@@ -47,19 +48,50 @@ public class SwapBallScript : MonoBehaviour
 
         direction.y = Random.Range(-0.5f, 0.5f);
         rb.linearVelocity = direction * ballSpeed;
+        isMoving = true;
     }
 
     private void Update()
     {
         transform.Rotate(0f, 0f, rotationBallSpeed * Time.deltaTime);
+        Debug.Log(ballSpeed);
+
+      
     }
+    private void OnCollisionEnter2D(Collision2D other)
+    {
+        if (other.gameObject.tag == "downWall")
+        {
+            ballSpeed += 0.5f;
+        }
+        if (other.gameObject.tag == "upWall")
+        {
+            ballSpeed += 0.5f;
+        }
+        if (other.gameObject.tag == "playerPaddle")
+        {
+            ballSpeed += 0.5f;
+        }
+        if (other.gameObject.tag == "CPU")
+        {
+            ballSpeed += 0.5f;
+        }
+        if (ballSpeed > 15)
+        {
+            ballSpeed = 15;
+        }
+    }
+
+
     public void ResetBall()
     {
         rb.linearVelocity = Vector2.zero;
         transform.position = Vector2.zero;
 
-      
+        //Invoke("Launch", timeToMoveBall);
+        isMoving = false;
         StartCoroutine(PlayBallRoutine());
+        ballSpeed = 7.0f;
     }
     
     private IEnumerator PlayBallRoutine()

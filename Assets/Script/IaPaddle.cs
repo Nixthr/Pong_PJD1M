@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class IaPaddle : MonoBehaviour
@@ -18,7 +19,7 @@ public class IaPaddle : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       if (ball != null)
+       if (ball != null && ball.isMoving == true)
         {
             if (ball.transform.position.y > transform.position.y)
             {
@@ -32,4 +33,6 @@ public class IaPaddle : MonoBehaviour
         
 
     }
+   
+    
 }
