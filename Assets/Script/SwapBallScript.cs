@@ -76,9 +76,9 @@ public class SwapBallScript : MonoBehaviour
         {
             ballSpeed += 0.5f;
         }
-        if (ballSpeed > 15)
+        if (ballSpeed > 50)
         {
-            ballSpeed = 15;
+            ballSpeed = 50;
         }
     }
 
