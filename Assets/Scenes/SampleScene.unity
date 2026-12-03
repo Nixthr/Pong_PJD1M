@@ -133,7 +133,7 @@ GameObject:
   - component: {fileID: 428549041}
   m_Layer: 0
   m_Name: CPU
-  m_TagString: Untagged
+  m_TagString: CPU
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1025,7 +1025,7 @@ GameObject:
   - component: {fileID: 915711066}
   m_Layer: 0
   m_Name: PLAYER
-  m_TagString: Untagged
+  m_TagString: playerPaddle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1466,7 +1466,7 @@ GameObject:
   - component: {fileID: 1513640864}
   m_Layer: 0
   m_Name: DOWN WALL
-  m_TagString: Untagged
+  m_TagString: downWall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1965,7 +1965,7 @@ GameObject:
   - component: {fileID: 2111203185}
   m_Layer: 0
   m_Name: UP WALL
-  m_TagString: Untagged
+  m_TagString: upWall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
