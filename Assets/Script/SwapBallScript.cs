@@ -62,23 +62,23 @@ public class SwapBallScript : MonoBehaviour
     {
         if (other.gameObject.tag == "downWall")
         {
-            ballSpeed += 0.5f;
+            ballSpeed += 2.5f;
         }
         if (other.gameObject.tag == "upWall")
         {
-            ballSpeed += 0.5f;
+            ballSpeed += 2.5f;
         }
         if (other.gameObject.tag == "playerPaddle")
         {
-            ballSpeed += 0.5f;
+            ballSpeed += 2.5f;
         }
         if (other.gameObject.tag == "CPU")
         {
-            ballSpeed += 0.5f;
+            ballSpeed += 2.5f;
         }
-        if (ballSpeed > 50)
+        if (ballSpeed > 350)
         {
-            ballSpeed = 50;
+            ballSpeed = 350;
         }
     }
 
@@ -91,7 +91,7 @@ public class SwapBallScript : MonoBehaviour
         //Invoke("Launch", timeToMoveBall);
         isMoving = false;
         StartCoroutine(PlayBallRoutine());
-        ballSpeed = 7.0f;
+        ballSpeed = 10.0f;
     }
     
     private IEnumerator PlayBallRoutine()

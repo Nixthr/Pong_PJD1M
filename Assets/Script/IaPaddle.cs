@@ -2,10 +2,13 @@ using Unity.VisualScripting;
 using UnityEngine;
 
 public class IaPaddle : MonoBehaviour
+
 {
 
     [SerializeField] private float speed;
     private SwapBallScript ball;
+    private int paddleHeight;
+    private int ballY;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -29,8 +32,12 @@ public class IaPaddle : MonoBehaviour
             {
                 transform.Translate(Vector2.down * speed * Time.deltaTime);
             }
+
         }
-        
+
+        // Exemplo: fazer a IA tentar rebater usando a parte superior do paddle
+        float edgeOffset = paddleHeight * 5.5f;
+        float desiredCenterY = ballY + edgeOffset;
 
     }
    

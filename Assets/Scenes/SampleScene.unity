@@ -271,7 +271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f67dacf9d814ecd4791765748ab281c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IaPaddle
-  speed: 5
+  speed: 3.5
 --- !u!1 &447024373
 GameObject:
   m_ObjectHideFlags: 0
@@ -1193,7 +1193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2dc1daa025436d47b265b79f6f145ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPaddle
-  speed: 5
+  speed: 4
 --- !u!1 &916724093
 GameObject:
   m_ObjectHideFlags: 0
@@ -1762,7 +1762,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b6b15dc8598aa41459b2ee236d1c1bb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwapBallScript
-  ballSpeed: 7
+  ballSpeed: 10
   rotationBallSpeed: 360
   timeToMoveBall: 2
   contagemRegressiva: 0.5
