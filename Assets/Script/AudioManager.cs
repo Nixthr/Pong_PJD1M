@@ -14,13 +14,38 @@ public class AudioManager : MonoBehaviour
     public AudioClip musicOst5;
     public AudioClip musicOst6;
 
-    private void Start()
+    private void Awake()
     {
-        musicSource.clip = musicOst;
-        musicSource.Play();
-
+        int randomMusic = Random.Range(0, 6);
+        if (randomMusic == 0)
+        {
+            musicSource.clip = musicOst;
+            musicSource.Play();
+        }
+        else if (randomMusic == 1)
+        {
+            musicSource.clip = musicOst2; 
+            musicSource.Play();
+        }
+        else if (randomMusic == 2)
+        {
+            musicSource.clip = musicOst3;
+            musicSource.Play();
+        }
+        else if (randomMusic == 3)
+        {
+            musicSource.clip = musicOst4;
+            musicSource.Play();
+        }
+        else if (randomMusic == 4)
+        {
+            musicSource.clip = musicOst5;
+            musicSource.Play();
+        }
+        else if (randomMusic == 5)
+        {
+            musicSource.clip = musicOst6;
+            musicSource.Play();
+        }
     }
-
-
-
 }

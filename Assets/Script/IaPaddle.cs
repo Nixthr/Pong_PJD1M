@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -9,30 +10,38 @@ public class IaPaddle : MonoBehaviour
     private SwapBallScript ball;
     private int paddleHeight;
     private int ballY;
+    private Collider2D cl2D;
+    private float MoveY;
+    private Rigidbody2D rb2d;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
 
         ball = FindAnyObjectByType(typeof(SwapBallScript)) as SwapBallScript;
-
-        
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
+
        if (ball != null && ball.isMoving == true)
         {
-            if (ball.transform.position.y > transform.position.y)
+            if (ball.transform.position.y > rb2d.transform.position.y)
             {
-                transform.Translate(Vector2.up * speed * Time.deltaTime);
+                MoveY = rb2d.position.y + 1 * speed * Time.fixedDeltaTime;
             }
-            else if (ball.transform.position.y < transform.position.y)
+            else if (ball.transform.position.y < rb2d.transform.position.y)
             {
-                transform.Translate(Vector2.down * speed * Time.deltaTime);
+                MoveY = rb2d.position.y - 1 * speed * Time.fixedDeltaTime;
             }
 
+            MoveY = Mathf.Clamp(MoveY, -3f, 3f);
+
+            Vector2 movimento = new Vector2(rb2d.position.x, MoveY);
+
+            rb2d.MovePosition(movimento);
         }
 
         // Exemplo: fazer a IA tentar rebater usando a parte superior do paddle

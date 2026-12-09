@@ -56,6 +56,7 @@ public class SwapBallScript : MonoBehaviour
         transform.Rotate(0f, 0f, rotationBallSpeed * Time.deltaTime);
         Debug.Log(ballSpeed);
 
+
       
     }
     private void OnCollisionEnter2D(Collision2D other)
