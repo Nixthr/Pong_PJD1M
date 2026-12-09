@@ -1,2 +1,19 @@
 fileFormatVersion: 2
 guid: 2f16b50974ab6fb439b969d68c85e812
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicSource: {instanceID: 0}
+  - SFXSource: {instanceID: 0}
+  - musicOst: {fileID: 8300000, guid: 063636b76239d92459bd24dcc4e72283, type: 3}
+  - musicOst2: {fileID: 8300000, guid: 737f14918f8435d45926ee8529dc232a, type: 3}
+  - musicOst3: {fileID: 8300000, guid: e294e9c68417d2c4981361f65d6dddc3, type: 3}
+  - musicOst4: {fileID: 8300000, guid: b9af5cd051725304a9a0a865e24dc96a, type: 3}
+  - musicOst5: {fileID: 8300000, guid: aeac836221ecd3e43a03406c9143ea85, type: 3}
+  - musicOst6: {fileID: 8300000, guid: f4bc5539ff2d685479a28b2fce0ec039, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
