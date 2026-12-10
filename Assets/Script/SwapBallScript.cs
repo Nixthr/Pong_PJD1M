@@ -55,6 +55,7 @@ public class SwapBallScript : MonoBehaviour
     {
         transform.Rotate(0f, 0f, rotationBallSpeed * Time.deltaTime);
         Debug.Log(ballSpeed);
+        int randomDash = Random.Range(0, 15);
 
 
       
@@ -76,6 +77,7 @@ public class SwapBallScript : MonoBehaviour
         if (other.gameObject.tag == "CPU")
         {
             ballSpeed += 2.5f;
+           
         }
         if (ballSpeed > 350)
         {

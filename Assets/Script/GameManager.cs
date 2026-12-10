@@ -7,7 +7,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private int aiScore;
     [SerializeField] private TextMeshProUGUI playerScoreText;
     [SerializeField] private TextMeshProUGUI aiScoreText;
-
+    private int multiplierRound;
+    TextMeshProUGUI multiplier;
     public void PlayerAddPoint()
     {
         playerScore++;
@@ -22,4 +23,15 @@ public class GameManager : MonoBehaviour
         aiScoreText.text = aiScore.ToString();
 
     }
-}
+
+    public void Update()
+    {
+      
+        
+        
+        }
+
+
+
+    }
+
